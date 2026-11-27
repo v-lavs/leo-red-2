@@ -668,7 +668,7 @@
         stagger: 0.4,
         scrollTrigger: {
           trigger: baselineSection,
-          start: "top 50%",
+          start: "top 10%",
           toggleActions: "play none none none"
         }
       });
