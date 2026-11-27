@@ -4874,11 +4874,14 @@ form .btn_submit {
     .cta-banner__title {
         font-size: 36px;
     }
+}
 
+@media only screen and (max-width: 620px) {
     .cta-banner__img {
         display: none;
     }
 }
+
 @media only screen and (max-width: 580px) {
     .cta-banner__title {
         font-size: 28px;
