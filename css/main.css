@@ -4779,6 +4779,7 @@ form .btn_submit {
 .cta-banner__step {
     position: relative;
     counter-increment: step-counter;
+    white-space: nowrap;
 }
 
 .cta-banner__step:before {
@@ -4821,6 +4822,7 @@ form .btn_submit {
     padding: 17px 23px 17px 17px;
     border-radius: 35px;
     margin-top: auto;
+    white-space: nowrap;
 }
 
 .btn_main.cta-banner__btn .icon {
@@ -4876,11 +4878,6 @@ form .btn_submit {
     }
 }
 
-@media only screen and (max-width: 620px) {
-    .cta-banner__img {
-        display: none;
-    }
-}
 
 @media only screen and (max-width: 580px) {
     .cta-banner__title {
@@ -4888,6 +4885,20 @@ form .btn_submit {
     }
     .btn_main.cta-banner__btn {
         font-size: 16px;
+    }
+    .cta-banner__img {
+        /*display: none;*/
+        width: 120%;
+        left: -32px;
+        right: -32px;
+    }
+}
+@media only screen and (max-width: 380px) {
+    .cta-banner__img {
+        display: none;
+    }
+    .btn_main.cta-banner__btn {
+        font-size: 15px;
     }
 }
 
