@@ -4841,7 +4841,48 @@ form .btn_submit {
     transform: translateY(-50%);
     max-width: 762px;
 }
+@keyframes wingsPulse {
+    0%, 100% {
+        transform: translateY(-50%) scale(1);
+        opacity: 0.85;
+    }
+    50% {
+        transform: translateY(-50%) scale(1.07);
+        opacity: 1;
+    }
+}
+@keyframes wingsGlow {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 1;
+    }
+}
 
+.wings-bg {
+    /*position: absolute;*/
+    /*top: 50%;*/
+    /*left: 50%;*/
+    /*z-index: 1;*/
+    /*pointer-events: none;*/
+    /*will-change: transform, opacity;*/
+    /*animation: wingsPulse 4s linear infinite;*/
+
+    /*animation: wingsGlow 3.5s ease-in-out infinite;*/
+    transform-origin: center center;
+    animation: wingsPulse 1.5s linear infinite;
+}
+@keyframes wingsPulse {
+    0%, 100% {
+        transform: translateY(-50%) scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: translateY(-50%) scale(1.08); /* Крила плавно розходяться */
+        opacity: 1;
+    }
+}
 @media only screen and (max-width: 991px) {
     .section-about {
         padding: 45px 0;
