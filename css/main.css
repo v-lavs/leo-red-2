@@ -4824,7 +4824,13 @@ form .btn_submit {
     margin-top: auto;
     white-space: nowrap;
 }
-
+.btn_main.cta-banner__btn:hover{
+    color: #FFFFFF;
+    background-color: #000000;
+}
+.btn_main.cta-banner__btn:hover .icon {
+    filter:invert(1);
+}
 .btn_main.cta-banner__btn .icon {
     width: 35px;
     height: 35px;
